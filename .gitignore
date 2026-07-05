@@ -1,0 +1,12 @@
+# Data (downloaded on first run — 653 MB zip / 2.9 GB GeoTIFF)
+data/
+
+# Generated output
+dark_sites_map.html
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
